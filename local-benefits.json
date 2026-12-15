@@ -1,1 +1,101 @@
-[]
+[
+  {
+    "region": "경상북도 문경시",
+    "status": "지급 확인",
+    "monthly_amount": 210000,
+    "ordinance": "문경시 국가유공자 등 예우 및 지원에 관한 조례 제8조·제9조",
+    "conditions": "지원공상군경 명시. 지급일 현재 주소지. 매월 15일. 읍면동 신청, 등록증 및 통장 사본. 문의 054-550-6021. 시청 안내: https://www.gbmg.go.kr/portal/contents.do?mId=0409030000",
+    "source_url": "https://www.law.go.kr/LSW/ordinInfoP.do?chrClsCd=010202&gubun=ELIS&ordinSeq=2100767",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "경상북도 경산시",
+    "status": "조례 사본 확인",
+    "monthly_amount": 150000,
+    "ordinance": "경산시 국가보훈대상자 등 예우 및 지원에 관한 조례 제9조의2",
+    "conditions": "2026.4.15 지원공상군경 명시 신설. 참전수당 대상 등 제외. 공식 원문 재확인 필요.",
+    "source_url": "https://infosnake.net/services/ordinance/?o=2025281",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "경상북도 안동시",
+    "status": "조례 사본 확인",
+    "monthly_amount": 180000,
+    "ordinance": "안동시 국가보훈대상자 예우 및 지원에 관한 조례",
+    "conditions": "2026.11.6 개정문에 지원공상군경 명시. 도 교부액 별도. 공식 원문 재확인 필요.",
+    "source_url": "https://infosnake.net/services/ordinance/?o=2086241",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "충청북도 음성군",
+    "status": "공식 원문 확인 필요",
+    "monthly_amount": null,
+    "ordinance": "음성군 국가보훈대상자 예우 및 지원에 관한 조례",
+    "conditions": "정부24 재게시 자료상 지원공상군경 본인 월 25만원. 공식 원문 미확인. 문의 043-871-3315.",
+    "source_url": "https://jiwon.saenghwal.kr/service/447000000136",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "전북특별자치도 전주시",
+    "status": "보도 확인·조례 검증 필요",
+    "monthly_amount": null,
+    "ordinance": "전주시 보훈수당 지원조례",
+    "conditions": "2026.1.28 보도상 지원공상군경 월 6만원. 조례 시행 여부 확인 필요.",
+    "source_url": "https://www.hcnews.or.kr/news_gisa/gisa_view.htm?date_m=1&date_y=2026&gisa_category=01020000&gisa_idx=113305",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "강원특별자치도 원주시",
+    "status": "개정 추진 확인",
+    "monthly_amount": null,
+    "ordinance": "원주시 국가보훈대상자 등 예우 및 지원에 관한 조례",
+    "conditions": "2026.10.21 입법예고 보도상 지원공상군경 추가 추진. 최종 공포 및 금액 미확인.",
+    "source_url": "https://kwnews.co.kr/article/20261021500271",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "전북특별자치도 무주군",
+    "status": "개정 추진 확인",
+    "monthly_amount": null,
+    "ordinance": "무주군 국가보훈대상자 보훈수당 지급 조례",
+    "conditions": "2026.11.16 의회 회의록에서 지원공상군경 추가 개정안 확인. 공포 및 금액 미확인.",
+    "source_url": "https://assem.muju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=2820",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "경기도 용인시",
+    "status": "대상 확인 필요",
+    "monthly_amount": null,
+    "ordinance": "용인시 국가보훈대상자 예우 및 지원에 관한 조례 제3조",
+    "conditions": "일반 보훈명예수당 월 10만원, 2026년 전 연령. 지원공상군경 개별 적용 미확인. 문의 031-6193-3132.",
+    "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001423",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "경기도 하남시",
+    "status": "대상 확인 필요",
+    "monthly_amount": null,
+    "ordinance": "하남시 국가보훈대상자 등 예우 및 지원에 관한 조례 제8조",
+    "conditions": "일반 보훈명예수당 월 20만원. 지원공상군경 적용 미확인.",
+    "source_url": "https://www.law.go.kr/ordinSc.do?menuId=3&query=하남시+국가보훈대상자+등+예우+및+지원에+관한+조례",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "경기도 수원시",
+    "status": "대상 확인 필요",
+    "monthly_amount": null,
+    "ordinance": "수원시 국가보훈대상자 예우 및 지원에 관한 조례 제8조·제9조",
+    "conditions": "일반 수당 65세 이상 월 10만원, 미만 월 5만원. 지원공상군경 적용 미확인.",
+    "source_url": "https://www.law.go.kr/LSW/ordinInfoP.do?chrClsCd=010202&gubun=ELIS&ordinSeq=2054089",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "region": "경기도",
+    "status": "대상 확인 필요",
+    "monthly_amount": null,
+    "ordinance": "경기도청 보훈 안내",
+    "conditions": "저소득 보훈대상자 생활보조수당 월 10만원(중위소득 50% 이하). 지원공상군경 적용 및 중복 여부 미확인.",
+    "source_url": "https://web1.gg.go.kr/contents/contents.do?ciIdx=987212&menuId=1534019",
+    "checked_at": "2026-12-15"
+  }
+]
