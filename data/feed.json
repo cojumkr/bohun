@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:04:53.094828+00:00",
+  "updated": "2026-12-23T05:58:56.484505+00:00",
   "items": [
     {
       "title": "원주시 보훈영예수당 지원 확대·편의성 높인다 - 강원일보",
@@ -16,6 +16,12 @@
     {
       "title": "복권판매점 우선계약 대상에 참전유공자 배우자 등 14만명 추가 - 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWRENm83cHdpcWNaYjB3T3FHNU5seFBUNTV3b1QxaThPNDRWWndISjRIZ0tJMDdfTUlralJFLVlVN1N5MGNkVndIbVZadHFOdGQ0b2RHTHBFV2djTnhLZUdHMDRuTkVVSlJVU2JIZkd1UXR5X2tBVlYwWDh0MUJEOU1IQVpFZXF6bTdkWkd3?oc=5",
+      "kind": "지원공상군경 뉴스",
+      "date": "Tue, 27 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "참전유공자 배우자도 복권 판매점 열 수 있다… 4.4%는 연 수익 1억 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00TFI1eFo4ci1qaXVPWDcwb1F0cXFZN2pmQXdKZWJmeWxmMW0wVGwxWlVaOXVsX0xBQ3h1XzhUcVFhVFBZSWd1NWNVZkFKanc5c1RUTzBTamhoTjFWN1lDUi0xb00zY2NlWXZQaWJB0gFzQVVfeXFMTlFPVHFOV1RMWWxEZnlNMU12SXBDMmlMc3N0OUptQVFQcGh5RDJsbENGdTBUWVdUTEVtcmlaUDVlNjdpN09lUDZaQzVzclhtMlQzZGE4UmlfbllIcFVtTHdCWDhDb0VsZGMzYXJBNUJfUmR3RQ?oc=5",
       "kind": "지원공상군경 뉴스",
       "date": "Tue, 27 Oct 2026 07:00:00 GMT"
     },
@@ -38,20 +44,14 @@
       "date": "Tue, 27 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "로또 판매점 되는 것도 '로또'…우선계약 대상 14만명 늘어난다 - 마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9saFIwellOTzN2c09oOGVvbnJlN2w3WDF6MUpObElDeEpGalIwNnBPZjRob2tPaUp2cF9NMzJoZDRFcHJJb3dCd1NfMDZTd196VlVMaHNvRjNzZFFlYlBUYXVBbGFPS3ctWl8zN1AydkYxX0E?oc=5",
-      "kind": "지원공상군경 뉴스",
-      "date": "Tue, 27 Oct 2026 07:00:00 GMT"
-    },
-    {
       "title": "기획예산처, 로또복권 우선계약 대상 확대 추진 및 전자복권 관련 수탁사업자 위약벌 부과 - 누리일보",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15ZWdOZEUxZzlNQ0lFV1BRQW9lS3BDcjl6d2FYaDRUVk9oUlV3Y3FUNkZaVXpWdWl6QmJPNHFpMXpDZ21DWHkyYkNDcVVBSktRak15VlRMbkFYdFlY?oc=5",
       "kind": "지원공상군경 뉴스",
       "date": "Tue, 27 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "복권판매 우선계약 대상 14만명 확대…구매자 편의 높인다 - 아주경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10bk9fRHFmaVhPb01PRHZWVUY5aE5KRC1UU2V5SGlaZjYzZ1pCSkFjTlR1eExSLTJmeDJiMzZhZGhIRUxLeDFkZEVzNTU5VjBrbWFva0FSbHNlQdIBWEFVX3lxTE56di1lejQ2Y2JXT2pkaUlwOExnc25PaWRUTUZ2WDhyVFhOcGdCSVJVcGFZbDhleWc0cWQ0dXAzazFIdmRUTEhKR3YzSE1abWQ0eFBVNU5ySlU?oc=5",
+      "title": "로또 판매점 되는 것도 '로또'…우선계약 대상 14만명 늘어난다 - 마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9saFIwellOTzN2c09oOGVvbnJlN2w3WDF6MUpObElDeEpGalIwNnBPZjRob2tPaUp2cF9NMzJoZDRFcHJJb3dCd1NfMDZTd196VlVMaHNvRjNzZFFlYlBUYXVBbGFPS3ctWl8zN1AydkYxX0E?oc=5",
       "kind": "지원공상군경 뉴스",
       "date": "Tue, 27 Oct 2026 07:00:00 GMT"
     },
@@ -110,22 +110,40 @@
       "date": "Wed, 26 Jun 2024 07:00:00 GMT"
     },
     {
-      "title": "보훈수당 사각지대 '準 국가유공자'…권익위 \"지원 확대하라\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14bklacE1Pa3g0c0RFdVI0YnY3Rmg2cW83X0hXZlJZaUprVEM4Z2RoRTNyYThSdEk4aXBXc213TEl3VDNJMldyYlFwTU5aYTRUeWxvdlkwcmdLdHfSAWBBVV95cUxQbE5zMHU0endQazVNR2VmOEhST3FfN2d5cVNSSnJjWEEtaHRZUDdDcENYM3hQMWxQd1FIeHBqZnRzdTlpRGhyWngzNWU2RDBzaUZ6bl9TX3ppRGhiRmwycHY?oc=5",
-      "kind": "지원공상군경 뉴스",
-      "date": "Fri, 07 Nov 2025 08:00:00 GMT"
-    },
-    {
       "title": "국가유공자 등 LPG차량 세금인상분 지원 - KDI 경제교육정보센터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ma1pNSGdfQUlVcElQRkdfeVp4QVAxTDk5SHhKRC0wMHppaFFYTGxUM0k2UnM2WVdsbDNiQWluWEpPekxYaVQ4dkUzWjhpTTRZd3R5elk1X1huVloya3VFakpjbHVoeXY0?oc=5",
       "kind": "지원공상군경 뉴스",
       "date": "Fri, 24 Feb 2023 00:16:23 GMT"
     },
     {
+      "title": "보훈수당 사각지대 '準 국가유공자'…권익위 \"지원 확대하라\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14bklacE1Pa3g0c0RFdVI0YnY3Rmg2cW83X0hXZlJZaUprVEM4Z2RoRTNyYThSdEk4aXBXc213TEl3VDNJMldyYlFwTU5aYTRUeWxvdlkwcmdLdHfSAWBBVV95cUxQbE5zMHU0endQazVNR2VmOEhST3FfN2d5cVNSSnJjWEEtaHRZUDdDcENYM3hQMWxQd1FIeHBqZnRzdTlpRGhyWngzNWU2RDBzaUZ6bl9TX3ppRGhiRmwycHY?oc=5",
+      "kind": "지원공상군경 뉴스",
+      "date": "Fri, 07 Nov 2025 08:00:00 GMT"
+    },
+    {
       "title": "신안군, 국가보훈대상자 보훈수당 월 5만 원에서 15만 원으로 - 뉴데일리",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGa1JMRVFBaDQzOWhKd3hUNWpIbnJzckV0YmZjQ3lWaG9vaE4tVkx4VXdrZGxTSjAyVDZyeDVCeFVLbFpCbWxVVldYdW0zM0FGb3otaUFrMm00QmlMRjNoZF9YMncxV1Y4WVdtdWh6S253dDFtbUJvNW1n0gF_QVVfeXFMT0NuYWNHTVhKcWpMN0hXWC1QeWNDOVdENEt0Y3NueVdCQ2ZFSlNmc2M3a3B3RXAySXVUTWhSWmpCV2Z1WlhEUG1mbXRxcGh0b09EaUczeGtNTTc4elppRTRGTzd5MWdWZlZpdUZjM0hMREY0aGVDVFQybGtsTWd4Zw?oc=5",
       "kind": "보훈정책 뉴스",
       "date": "Mon, 21 Dec 2026 22:59:35 GMT"
+    },
+    {
+      "title": "신안군 보훈수당 3배 인상…월 5만원에서 15만원으로 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUbVNhX0Z6QTJmMkJBTzRaNnRpOVl0cTY2VXRUaHBFbFZsT0tkbkFwUnUzU0RDekl6MjNJdjdZbHNobV9OTkM1RVRabGtRaTFQbVhEMU5nZkh2UmdiNWtqa3NSbjd1UDd0ckFYR3dVOA?oc=5",
+      "kind": "보훈정책 뉴스",
+      "date": "Mon, 21 Dec 2026 05:38:15 GMT"
+    },
+    {
+      "title": "신안군 \"보훈수당 대폭 인상으로 국가유공자 예우 강화\" - KBC광주방송",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZdm01ZTVtNTNqOVlGZGJJZzNZeS1ia3BXbVhrOXlLVnZpSDc3bFJUTk12MzkzZFdGd2dtMHNWdnp6TWlKSkZVbTdKZkhYbmQ4SXJrWjk0b2pKenlmMHgyUS1n?oc=5",
+      "kind": "보훈정책 뉴스",
+      "date": "Mon, 21 Dec 2026 08:23:52 GMT"
+    },
+    {
+      "title": "충북남부보훈지청, 청주 지역 보훈위탁병원‘가톨릭피부과의원’추가 지정 - 청주일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vWWJKanNlWUxwcGhIQ3YtTUxHSFUyUy1hT1JpTm5hN1lGckEwT0RUSmU2ekhKZ1l2WDk0SEhuLW03Wm10YjBlNjJHZGlzdmxCYmpBT2xhcG00SGF2aHc2ekNzMTUwaW9OV3RJ?oc=5",
+      "kind": "보훈정책 뉴스",
+      "date": "Mon, 21 Dec 2026 00:43:32 GMT"
     },
     {
       "title": "신안군, 보훈수당 월 5만 원에서 15만 원으로 - 전남인뉴스",
@@ -138,24 +156,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZ2p1dTIyelN2YXVxS0FzOTVHcmJEbmsyUGFmd2NreXB1UWNlZ3FJRDhzeUItZ284OW9DWTJIdlBBZ0g5VUREM1QwOHJVYjNFLURNVmt0U0RIMlpGY0k3Ymt5MlpMdlVvYVh3dtIBb0FVX3lxTE9PY2xLTlIzbEZRMFJpN19UVERWWmhnb2tWZTRGYzNjdFVDY2pGLW9Menk2OVlhVUV2ZkwwT3Jia2pHeWZhVUZ6S215ay00T2VzUzJHb0dyYjY1TThTVGFOdTNkcXV0UmRkcUo2N3JUWQ?oc=5",
       "kind": "보훈정책 뉴스",
       "date": "Tue, 22 Dec 2026 07:48:25 GMT"
-    },
-    {
-      "title": "신안군 보훈수당 3배 인상…월 5만원에서 15만원으로 - 전남일보|진일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUbVNhX0Z6QTJmMkJBTzRaNnRpOVl0cTY2VXRUaHBFbFZsT0tkbkFwUnUzU0RDekl6MjNJdjdZbHNobV9OTkM1RVRabGtRaTFQbVhEMU5nZkh2UmdiNWtqa3NSbjd1UDd0ckFYR3dVOA?oc=5",
-      "kind": "보훈정책 뉴스",
-      "date": "Mon, 21 Dec 2026 05:38:15 GMT"
-    },
-    {
-      "title": "충북남부보훈지청, 청주 지역 보훈위탁병원‘가톨릭피부과의원’추가 지정 - 청주일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vWWJKanNlWUxwcGhIQ3YtTUxHSFUyUy1hT1JpTm5hN1lGckEwT0RUSmU2ekhKZ1l2WDk0SEhuLW03Wm10YjBlNjJHZGlzdmxCYmpBT2xhcG00SGF2aHc2ekNzMTUwaW9OV3RJ?oc=5",
-      "kind": "보훈정책 뉴스",
-      "date": "Mon, 21 Dec 2026 00:43:32 GMT"
-    },
-    {
-      "title": "신안군 \"보훈수당 대폭 인상으로 국가유공자 예우 강화\" - KBC광주방송",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZdm01ZTVtNTNqOVlGZGJJZzNZeS1ia3BXbVhrOXlLVnZpSDc3bFJUTk12MzkzZFdGd2dtMHNWdnp6TWlKSkZVbTdKZkhYbmQ4SXJrWjk0b2pKenlmMHgyUS1n?oc=5",
-      "kind": "보훈정책 뉴스",
-      "date": "Mon, 21 Dec 2026 08:23:52 GMT"
     },
     {
       "title": "신안군, 내년부터 보훈수당 대폭 인상…최대 월 20만 원 지급 - 뉴스21 통신",
@@ -206,6 +206,12 @@
       "date": "Mon, 21 Dec 2026 05:03:00 GMT"
     },
     {
+      "title": "신안군, '보훈수당 3배 대폭 인상'... 국가유공자 예우 강화 - 뉴스워커",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tb3p3ZzF5MTJySEcwa0d0N0VTM0JJc2VkNl9Db1VHR1Awd0JBaUdtOFNFcGxXTE80b0Jtd1NJY0lWUXRucGEtSld5Wl9tWE56YjVzdm5GVFZ3NWd6dnNWeDZBUnRReXAxeGx0QWFlckjSAXRBVV95cUxNNnhQSk5veXNDM25zM1Q3ajhDcWsxUHFaTFc4clVXQkVxWkxuRTJlMmYzSzhkRWp0bHRfRl9zY2tDeFl0dUlYR212bElaM1FZYllQMGZBMWZ1Tm9Nc2o0MTNvNWhrbTBUdUhzODlZUzZQbWpwRw?oc=5",
+      "kind": "보훈정책 뉴스",
+      "date": "Mon, 21 Dec 2026 07:08:16 GMT"
+    },
+    {
       "title": "참전명예수당 등 보훈급여금 대폭 인상 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uSTI5T1VBUFZWdWN4ZmlUcHAwNXNXLXIxX1FPcnZTWnhlSlh4U2RERi14czRielJRUi1lS3V6MkVJR3hvUmNFaHNFeENCQjVJa0ZONkFBZ2d0bFY3Zm1GUkp5V1doR21NWE8xS1Bn?oc=5",
       "kind": "보훈정책 뉴스",
@@ -218,10 +224,10 @@
       "date": "Mon, 07 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "신안군, 내년 국가보훈수당 3배 인상…국가유공자 예우 강화 - 중앙이코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZW5DclN6X3FTQjF4MmdNbVVFTW5lVG9qMEh5bTJCX0I1cnpkZUhhY2VWR285TTJYVjdqalIzSkFXYklDcWVWc2FDQWF0b2sybll2WjVmakhFMHBCMHdUU29yZ0xyZW9GTlN6blhpc2lvdw?oc=5",
+      "title": "대전보훈청, 신규 위탁 병원 지정…\"양질 의료 서비스\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95U2FtbjdwZnR4aF93ZnJUYTYteGNPa0xvZjgyS3FOdGRZX2U2RjIxbDBtMTJsMk9EZXZvVEcxMWtKMjZocjUtSl9aTzNndUYwLVNZQnlSMWRWSl8wN2s5Q1JqVjU2eTVPdk9QRElMY25aUlFhcW5XctIBeEFVX3lxTE95U2FtbjdwZnR4aF93ZnJUYTYteGNPa0xvZjgyS3FOdGRZX2U2RjIxbDBtMTJsMk9EZXZvVEcxMWtKMjZocjUtSl9aTzNndUYwLVNZQnlSMWRWSl8wN2s5Q1JqVjU2eTVPdk9QRElMY25aUlFhcW5Xcg?oc=5",
       "kind": "보훈정책 뉴스",
-      "date": "Mon, 21 Dec 2026 07:57:25 GMT"
+      "date": "Tue, 15 Dec 2026 04:27:54 GMT"
     },
     {
       "title": "강원·제주대학병원, 내달 1일부터 '준보훈병원' 진료 개시 - 연합뉴스",
@@ -230,22 +236,22 @@
       "date": "Sun, 29 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "부산미남병원, 국가보훈부 보훈위탁병원 신규 지정… 27년 1월부터 본격 진료 - edaily.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmpObmx0eUpGSjB3TE1DTXVDSGthYXVMWERxOE1ocG03dVltZFpoM2ludjhyXy1GekVfcHJOLXpLLVE2Q0pvS1gyUVlZQmNLZ3l6Y3QtOHRDOXliMUIxZjhqa3FXQVdQaV9QbWVOR2dwc3k2Q3FscmhVOTN0QkNveA?oc=5",
+      "title": "신안군, 내년 국가보훈수당 3배 인상…국가유공자 예우 강화 - 중앙이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZW5DclN6X3FTQjF4MmdNbVVFTW5lVG9qMEh5bTJCX0I1cnpkZUhhY2VWR285TTJYVjdqalIzSkFXYklDcWVWc2FDQWF0b2sybll2WjVmakhFMHBCMHdUU29yZ0xyZW9GTlN6blhpc2lvdw?oc=5",
       "kind": "보훈정책 뉴스",
-      "date": "Wed, 16 Dec 2026 00:00:04 GMT"
-    },
-    {
-      "title": "신안군, 국가유공자 보훈수당 내년부터 월 15만원 - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ydWRIcmIyVVRxVWZUeUNtNkFYNmN3SHhLLWZLbndCRThucS1Xb3B0cXp4elppVEJBRl9XQ0RLdW5JaHZXb3RmN1Y1Yw?oc=5",
-      "kind": "보훈정책 뉴스",
-      "date": "Tue, 22 Dec 2026 00:48:35 GMT"
+      "date": "Mon, 21 Dec 2026 07:57:25 GMT"
     },
     {
       "title": "잡알리오 소개 - ALIO 공공기관 경영정보 공개시스템",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QRWtPei1fUUphQWsyVUtkaWFFaGR3ZHQzb0Y0dlFSV2pYNVVIMGN0dXMxS2tKOUFDR2hR?oc=5",
       "kind": "잡알리오 검색 후보",
       "date": "Mon, 01 Feb 2016 07:19:43 GMT"
+    },
+    {
+      "title": "잡알리오 소개 - ALIO 공공기관 경영정보 공개시스템",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ENGlNaW9oMVphdi1IWXBIdDhJVGxzaVhQNG5BbHo1b1pXMVVCNUI4MF9ET1RTMXhzbnBBQzRsWFIwSEVnLXNCVmNaQjluOXhCSDZrUnRxMktKQjFG?oc=5",
+      "kind": "잡알리오 검색 후보",
+      "date": "Mon, 21 Dec 2026 10:30:29 GMT"
     },
     {
       "title": "잡알리오 - ALIO 공공기관 경영정보 공개시스템",
@@ -356,22 +362,16 @@
       "date": "Thu, 12 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "잡알리오 - ALIO 공공기관 경영정보 공개시스템",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZG4wdzFTazVrMHlRVG96XzU4ekxfcEYweGZvNU90MDR0dVZDSXZrZnNralBRVkY4ak1WNGJaZnU1aEROaU04U3RzR1BjT1pSVF9mS2FoS3h5NDJnV1dUOGlfRHFHdThrdlZlVENCNEl4T1ZmM3c?oc=5",
-      "kind": "잡알리오 검색 후보",
-      "date": "Tue, 12 Aug 2025 07:00:00 GMT"
-    },
-    {
-      "title": "국가보훈부 - 국가보훈부",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VTXJPb2gyMHRsU2QyeG5zMFRpell2ZXk4eEgyNGhjUnIzcGtRdFNINmxCUHRUMGxtbUUw?oc=5",
-      "kind": "보훈부 채용 검색 후보",
-      "date": "Tue, 12 Mar 2013 10:32:09 GMT"
-    },
-    {
       "title": "타이틀 - 취업정보시스템",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnRWtoQ0NLeW9uN2EwcVlNTlRQY3FKR1VWLVE4ZXZOU0hUYmtfS2lWYkF1QjY1UHBQWkE0?oc=5",
       "kind": "보훈부 채용 검색 후보",
       "date": "Fri, 07 Apr 2023 17:08:54 GMT"
+    },
+    {
+      "title": "경북북부보훈지청 - 국가보훈부",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPelZ6WldIWGNkckFYT2dUMTJDa1FNU0pSOThGc0lXVVRfeGhuaGVUaGlNaGlVdTN4TjVLeHM4NmNULUxPRWQyblBzVTRZSkZ2NFpOa3JTeWFFMmNuYy1kT085cm1ELWs3bXBxOEQzZG8xelJEaGJjbWtmZTMyaWtrU2VqcEFPYzFQSlM4MmU3UzJ2NEg1eG5vb09GbEs1el9mbzlMLWFPTGZFeGh1Y3VxZWtqOFBEanBzS3RlcE1YOWkxUGZfZzQ3X25SVjNCbVM2dVhMaG9PLURGZw?oc=5",
+      "kind": "보훈부 채용 검색 후보",
+      "date": "Wed, 16 Dec 2026 17:32:05 GMT"
     },
     {
       "title": "전남동부보훈지청 - 광주지방청(전남광주통합특별시,전북) - 지(방)청소개 - 국가보훈부",
@@ -428,10 +428,10 @@
       "date": "Sun, 20 Dec 2026 07:14:54 GMT"
     },
     {
-      "title": "국무·차관회의 - 회의자료 - 보훈정책 - 국가보훈부",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaDhoWXNTdG1NQ0ZabFhRZTRHTzlwRTc0VWxQeHNCaXFnVFpWYXJ3a0tYVEFuODR4ZmN3TWI5T04xTEtPVUM5LWtpaHFIcnpZdHJ1NUltNE5mbzB6dGtOTFpydk9oT25yc2pmOTdDSjNOU3JDek03SkJDX3lDSzRrXzV5OWg5RkVyam5yV3ZlMGdFMFE5aTlCUmZ5ZHBqM2Fzc0gzd1dndDZqX0xpRUl4ejFwNlIwMjBBWk52UENaZmhPdFVxa1VCazh5cWF2QWFZU0Vtak5ZcGY2Y2FNcTZhWjQ4ZlFKYmxtaHFwOU9RVVBTdGhGdUlXSUFVLXNSZDNGY1FtX2N4X2hRd1hWQ2tPa0ZhRnA1Zw?oc=5",
+      "title": "채용공고 - 공지사항 - 보훈알림 - 국가보훈부",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLWhsc1JWdXR6VWVsR2tMY2hjV1UxV0xuUlA4RXN3Smk5ci1tWTd1emhoN3Qwd3loY3VtalBSSEpfRjBBR0l4Z2FEZDNOSkVRV0RRcFJZMXhVMFdXV1NfWmlxVGY5THVaWjNxQ1pqQ2w2dGF0WnVGX1lKWTk5TUxUMGU1WTMtU1ZvLVlLT2Y3eWstTUlDUDdySmhzU05WU18xamVkVFhfdXNzcmMxUFVndXdBN2FVT2d2VlA3bGY3U2JnbGdRMlkycFgwT1RYQ0hHRTd1SVpPb1Q5VkEyNndz?oc=5",
       "kind": "보훈부 채용 검색 후보",
-      "date": "Sun, 20 Dec 2026 11:58:54 GMT"
+      "date": "Fri, 18 Dec 2026 17:34:04 GMT"
     },
     {
       "title": "우리청소식 - 전북동부보훈지청 - 광주지방청(전남광주통합특별시,전북) - 지(방)청소개 - 국가보훈부",
@@ -458,6 +458,12 @@
       "date": "Sat, 19 Dec 2026 10:10:30 GMT"
     },
     {
+      "title": "서울북부보훈지청 - 서울지방청(서울,경기,강원) - 지(방)청소개 - 국가보훈부",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMm96cS1Fb2xPZDFkdVV4RlJ1ZzZzbEQya3BxVmNYYzhIWmIxTlRybmhXeVhPVXpIZ2xaUGRobE9YWW84NmR6SGJwTy1tZjIybURFaEtQVFZvUExkXzlMeFZqaFpZbEx2RE14SEpoLXFJUjd3bVQteFRMWk93YUpEMzlTRlhQVEd6WEtwY3dQdHdXam9nQ1huaGZGdFlDWFRBMi1MM3F6d3pxZUFDVjgzVDdwQnZkR0pab0M0YmZnZmFnX0JBU25mb1BBUGRKTENZYVl4bzdFYXBWUQ?oc=5",
+      "kind": "보훈부 채용 검색 후보",
+      "date": "Tue, 22 Dec 2026 14:25:37 GMT"
+    },
+    {
       "title": "지자체 보훈관련 자체법규 - 법령정보 - 정보 / 법령 - 국가보훈부",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhXSGQzaUZ2bUUwbC1tcDlfeWVZcmpFbmxkUnBWNHR2c2pGbC1fRzZqZFhxQkFIX01tQTFkYkNsa2FQNW9wQWdOb05Falk0WWRWLURrTmUxX2R6Vk9qN0xUMnlVT2tkZHpsSUtBR2dINnExdDU1OG5NdE1zWjZmZkJqeEp2bllaZ2J5bGZvTlJSZ0J6Z3JZVEtLUnFZdGplMG5GVlNPNnBjTzRSN29HN2NNTjVGS0h5NFZ5NGJoWDFrRUdEWmN4dXA2SG1vZHg3SnA1Y0I1V3NOaE5CeUE?oc=5",
       "kind": "보훈부 채용 검색 후보",
@@ -474,15 +480,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWM1Zm5ubTdyZkY1bmZUY3ZwWkktTlZ1RGlwcFhfSTE5MU9hcEVIdWZzekFZTlV1WUg2T2lUY3FJNk5nWTBXUlp5aHR5eERQcHJnNXp1TnFUTjV3bHlBcDk2Y3B4NFV6RDlYT01oRl9nNWpqUFF0d2VZWmJKcVBFaWhfUUwwZVRSbktNTlZfdUR6OXA1T0trdzBqbjQ5NWdDbHRJMWY4empYaWw0T2R3NmNBYU1xRE9Hc2R1djd3OWI0cmJDLWRBbzh4Nk9sNnU0enFvUzNrSGxaQQ?oc=5",
       "kind": "보훈부 채용 검색 후보",
       "date": "Fri, 18 Dec 2026 12:16:24 GMT"
-    },
-    {
-      "title": "지(방)청 - 업무추진비 - 사전정보공표 - 정보 / 법령 - 국가보훈부",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU085WkdHbU9oOWo4ZG02N21CTE0xMUtYb3RKZXowRUFPWUU1UWZNNnp5dXFPUWs1OGRfeDNGclFGZXdGSC1PNEIxamRYX2x3UWk3QWVhcmVpeGdXSE54X0NWZFVETldaZEkzZWFYdmt6SnZfMnFfVW5rRmZGVzFYVk42SF9jM0lQS2I0RVRFN0dULWM2ejRIU3pvLUxyTWhDMkRTT3NsLWxSd0lLVE1DRnBZLVBDX2lNY2pQZzkzWUVBeHk2elVOQ1ZzV3BNWUxTcnMtOGdxdw?oc=5",
-      "kind": "보훈부 채용 검색 후보",
-      "date": "Sat, 19 Dec 2026 17:23:50 GMT"
     }
   ],
-  "errors": [
-    "지원공상군경 뉴스 수집 실패: HTTPError"
-  ]
+  "errors": []
 }
